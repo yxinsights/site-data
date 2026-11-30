@@ -1,6 +1,6 @@
 {
  "schema": "yx_macro_dashboard/1",
- "generated_at": "2026-11-27T14:47:35+00:00",
+ "generated_at": "2026-11-30T13:50:00+00:00",
  "sections": {
   "factors": {
    "as_of": "2026-11-24",
@@ -592,8 +592,8 @@
    "source": "Federal Reserve, Summary of Economic Projections"
   },
   "treasury": {
-   "as_of": "2026-11-25",
-   "hash": "a47df446eb40",
+   "as_of": "2026-11-27",
+   "hash": "875f266a2769",
    "tenors": [
     "3M",
     "2Y",
@@ -606,63 +606,63 @@
    "curves": [
     {
      "key": "today",
-     "date": "2026-11-25",
+     "date": "2026-11-27",
      "yields": {
-      "3M": 4.34,
-      "2Y": 4.61,
-      "5Y": 4.65,
-      "10Y": 4.85,
-      "30Y": 5.24
-     }
-    },
-    {
-     "key": "one_month_ago",
-     "date": "2026-10-23",
-     "yields": {
-      "3M": 4.22,
+      "3M": 4.35,
       "2Y": 4.69,
-      "5Y": 4.82,
-      "10Y": 5.0,
+      "5Y": 4.74,
+      "10Y": 4.94,
       "30Y": 5.33
      }
     },
     {
-     "key": "one_year_ago",
-     "date": "2025-11-25",
+     "key": "one_month_ago",
+     "date": "2026-10-27",
      "yields": {
-      "3M": 3.9,
-      "2Y": 3.43,
-      "5Y": 3.55,
-      "10Y": 4.01,
-      "30Y": 4.67
+      "3M": 4.22,
+      "2Y": 4.7,
+      "5Y": 4.82,
+      "10Y": 4.99,
+      "30Y": 5.3
+     }
+    },
+    {
+     "key": "one_year_ago",
+     "date": "2025-11-26",
+     "yields": {
+      "3M": 3.92,
+      "2Y": 3.45,
+      "5Y": 3.56,
+      "10Y": 4.0,
+      "30Y": 4.64
      }
     }
    ],
    "spreads": [
     {
      "key": "today",
-     "date": "2026-11-25",
-     "10Y_minus_2Y": 0.24,
-     "30Y_minus_2Y": 0.63
-    },
-    {
-     "key": "one_month_ago",
-     "date": "2026-10-23",
-     "10Y_minus_2Y": 0.31,
+     "date": "2026-11-27",
+     "10Y_minus_2Y": 0.25,
      "30Y_minus_2Y": 0.64
     },
     {
+     "key": "one_month_ago",
+     "date": "2026-10-27",
+     "10Y_minus_2Y": 0.29,
+     "30Y_minus_2Y": 0.6
+    },
+    {
      "key": "one_year_ago",
-     "date": "2025-11-25",
-     "10Y_minus_2Y": 0.58,
-     "30Y_minus_2Y": 1.24
+     "date": "2025-11-26",
+     "10Y_minus_2Y": 0.55,
+     "30Y_minus_2Y": 1.19
     }
    ],
    "source": "US Treasury"
   },
   "indicators": {
    "as_of": "2026-11-27",
-   "hash": "65deec810968",
+   "hash": "6d42fc4d104f",
    "groups": [
     {
      "key": "employment",
@@ -1123,17 +1123,16 @@
       {
        "key": "treasury_10y",
        "label": "10-year Treasury yield",
-       "value": 4.85,
+       "value": 4.94,
        "unit": "%",
-       "prior": 4.91,
-       "change": -0.06,
-       "ref_period": "25 November 2026",
-       "ref_date": "2026-11-25",
-       "released": "2026-11-25",
+       "prior": 4.85,
+       "change": 0.09,
+       "ref_period": "27 November 2026",
+       "ref_date": "2026-11-27",
+       "released": "2026-11-27",
        "next_release": null,
        "z": null,
        "spark": [
-        4.96,
         5.0,
         5.0,
         4.99,
@@ -1156,24 +1155,24 @@
         4.92,
         4.92,
         4.91,
-        4.85
+        4.85,
+        4.94
        ],
        "source": "US Treasury"
       },
       {
        "key": "real_10y",
        "label": "10-year real yield (TIPS)",
-       "value": 2.73,
+       "value": 2.79,
        "unit": "%",
-       "prior": 2.79,
-       "change": -0.06,
-       "ref_period": "25 November 2026",
-       "ref_date": "2026-11-25",
-       "released": "2026-11-25",
+       "prior": 2.73,
+       "change": 0.06,
+       "ref_period": "27 November 2026",
+       "ref_date": "2026-11-27",
+       "released": "2026-11-27",
        "next_release": null,
        "z": null,
        "spark": [
-        2.64,
         2.66,
         2.66,
         2.64,
@@ -1196,24 +1195,24 @@
         2.77,
         2.79,
         2.79,
-        2.73
+        2.73,
+        2.79
        ],
        "source": "US Treasury"
       },
       {
        "key": "breakeven_10y",
        "label": "10-year breakeven inflation",
-       "value": 2.12,
+       "value": 2.15,
        "unit": "%",
        "prior": 2.12,
-       "change": 0.0,
-       "ref_period": "25 November 2026",
-       "ref_date": "2026-11-25",
-       "released": "2026-11-25",
+       "change": 0.03,
+       "ref_period": "27 November 2026",
+       "ref_date": "2026-11-27",
+       "released": "2026-11-27",
        "next_release": null,
        "z": null,
        "spark": [
-        2.32,
         2.34,
         2.34,
         2.35,
@@ -1236,7 +1235,8 @@
         2.15,
         2.13,
         2.12,
-        2.12
+        2.12,
+        2.15
        ],
        "source": "US Treasury",
        "note": "10-year Treasury yield minus the 10-year TIPS yield"
