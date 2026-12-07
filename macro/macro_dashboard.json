@@ -1,56 +1,38 @@
 {
  "schema": "yx_macro_dashboard/1",
- "generated_at": "2026-12-04T13:50:00+00:00",
+ "generated_at": "2026-12-07T14:11:11+00:00",
  "sections": {
   "factors": {
-   "as_of": "2026-12-01",
-   "hash": "52dbc2035719",
+   "as_of": "2026-12-04",
+   "hash": "62f484bd219e",
    "method": "Each day's market move is scored as a rolling one-year z-score, then combined into three factors.",
    "factors": [
     {
      "key": "risk_appetite",
      "label": "Risk appetite",
-     "latest": 1.13,
+     "latest": -1.41,
      "description": "Tracks how much risk markets are taking, from equity, high-yield credit, and crypto proxies, with equity volatility counting against it."
     },
     {
      "key": "liquidity",
      "label": "Liquidity",
-     "latest": -0.96,
+     "latest": 0.65,
      "description": "Tracks how easy financial conditions are, from Treasury and inflation-protected bond proxies and high-yield credit, with a stronger dollar and yen counting against it."
     },
     {
      "key": "inflation",
      "label": "Inflation",
-     "latest": 0.07,
+     "latest": 0.12,
      "description": "Tracks inflation pressure priced in markets, from energy, precious metals, industrial metals, and inflation-protected Treasury proxies."
     }
    ],
-   "regime": "Reflation",
+   "regime": "Risk-Off (Mixed)",
    "default_window": "1M",
    "windows": [
     "1M",
     "3M"
    ],
    "history": [
-    {
-     "date": "2026-09-02",
-     "risk_appetite": 0.52,
-     "liquidity": -0.03,
-     "inflation": 0.32
-    },
-    {
-     "date": "2026-09-03",
-     "risk_appetite": 0.98,
-     "liquidity": 0.5,
-     "inflation": 0.46
-    },
-    {
-     "date": "2026-09-04",
-     "risk_appetite": -0.37,
-     "liquidity": -0.11,
-     "inflation": -0.24
-    },
     {
      "date": "2026-09-08",
      "risk_appetite": -0.68,
@@ -378,8 +360,8 @@
     {
      "date": "2026-11-23",
      "risk_appetite": 3.9,
-     "liquidity": -1.81,
-     "inflation": -0.24
+     "liquidity": -1.62,
+     "inflation": -0.3
     },
     {
      "date": "2026-11-24",
@@ -390,7 +372,7 @@
     {
      "date": "2026-11-25",
      "risk_appetite": -0.09,
-     "liquidity": 0.88,
+     "liquidity": 0.87,
      "inflation": 0.44
     },
     {
@@ -410,6 +392,24 @@
      "risk_appetite": 1.13,
      "liquidity": -0.96,
      "inflation": 0.07
+    },
+    {
+     "date": "2026-12-02",
+     "risk_appetite": 0.21,
+     "liquidity": -0.26,
+     "inflation": 0.28
+    },
+    {
+     "date": "2026-12-03",
+     "risk_appetite": -0.34,
+     "liquidity": -0.33,
+     "inflation": 0.0
+    },
+    {
+     "date": "2026-12-04",
+     "risk_appetite": -1.41,
+     "liquidity": 0.65,
+     "inflation": 0.12
     }
    ],
    "source": "YX Insights"
@@ -649,8 +649,8 @@
    "source": "US Treasury"
   },
   "indicators": {
-   "as_of": "2026-12-03",
-   "hash": "8f1dc3990899",
+   "as_of": "2026-12-07",
+   "hash": "ac7735fd0233",
    "groups": [
     {
      "key": "employment",
@@ -659,17 +659,16 @@
       {
        "key": "payrolls",
        "label": "Nonfarm payrolls, monthly change",
-       "value": 165,
+       "value": -6,
        "unit": "thousand jobs",
-       "prior": 60,
-       "change": 105,
-       "ref_period": "October 2026",
-       "ref_date": "2026-10-01",
-       "released": "2026-11-06",
-       "next_release": "2026-12-04",
+       "prior": 144,
+       "change": -150,
+       "ref_period": "November 2026",
+       "ref_date": "2026-11-01",
+       "released": "2026-12-04",
+       "next_release": null,
        "z": null,
        "spark": [
-        134,
         237,
         -48,
         42,
@@ -691,25 +690,25 @@
         31,
         -10,
         186,
-        60,
-        165
+        3,
+        144,
+        -6
        ],
        "source": "Bureau of Labor Statistics"
       },
       {
        "key": "unemployment_rate",
        "label": "Unemployment rate",
-       "value": 4.1,
+       "value": 4.0,
        "unit": "%",
-       "prior": 4.2,
+       "prior": 4.1,
        "change": -0.1,
-       "ref_period": "October 2026",
-       "ref_date": "2026-10-01",
-       "released": "2026-11-06",
-       "next_release": "2026-12-04",
+       "ref_period": "November 2026",
+       "ref_date": "2026-11-01",
+       "released": "2026-12-04",
+       "next_release": null,
        "z": null,
        "spark": [
-        4.1,
         4.2,
         4.1,
         4.0,
@@ -732,24 +731,24 @@
         4.1,
         4.1,
         4.2,
-        4.1
+        4.1,
+        4.0
        ],
        "source": "Bureau of Labor Statistics"
       },
       {
        "key": "average_hourly_earnings",
        "label": "Average hourly earnings, year on year",
-       "value": 3.12,
+       "value": 2.97,
        "unit": "%",
-       "prior": 3.16,
-       "change": -0.04,
-       "ref_period": "October 2026",
-       "ref_date": "2026-10-01",
-       "released": "2026-11-06",
-       "next_release": "2026-12-04",
+       "prior": 3.18,
+       "change": -0.2,
+       "ref_period": "November 2026",
+       "ref_date": "2026-11-01",
+       "released": "2026-12-04",
+       "next_release": null,
        "z": null,
        "spark": [
-        4.18,
         4.08,
         3.97,
         4.11,
@@ -771,8 +770,9 @@
         3.38,
         3.21,
         3.11,
-        3.16,
-        3.12
+        3.22,
+        3.18,
+        2.97
        ],
        "source": "Bureau of Labor Statistics"
       },
@@ -1075,9 +1075,9 @@
        "unit": "%",
        "prior": 3.89,
        "change": 0.0,
-       "ref_period": "2 December 2026",
-       "ref_date": "2026-12-02",
-       "released": "2026-12-03",
+       "ref_period": "4 December 2026",
+       "ref_date": "2026-12-04",
+       "released": "2026-12-07",
        "next_release": null,
        "z": null,
        "spark": [
@@ -1100,8 +1100,8 @@
         3.88,
         3.88,
         3.88,
-        3.88,
-        3.88,
+        3.89,
+        3.89,
         3.89,
         3.89,
         3.89
