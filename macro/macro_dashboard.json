@@ -1,44 +1,38 @@
 {
  "schema": "yx_macro_dashboard/1",
- "generated_at": "2026-12-09T13:50:00+00:00",
+ "generated_at": "2026-12-10T13:50:00+00:00",
  "sections": {
   "factors": {
-   "as_of": "2026-12-08",
-   "hash": "b75aef1be4b8",
+   "as_of": "2026-12-09",
+   "hash": "b96bada97251",
    "method": "Each day's market move is scored as a rolling one-year z-score, then combined into three factors.",
    "factors": [
     {
      "key": "risk_appetite",
      "label": "Risk appetite",
-     "latest": 0.41,
+     "latest": 0.63,
      "description": "Tracks how much risk markets are taking, from equity, high-yield credit, and crypto proxies, with equity volatility counting against it."
     },
     {
      "key": "liquidity",
      "label": "Liquidity",
-     "latest": 0.01,
+     "latest": 0.86,
      "description": "Tracks how easy financial conditions are, from Treasury and inflation-protected bond proxies and high-yield credit, with a stronger dollar and yen counting against it."
     },
     {
      "key": "inflation",
      "label": "Inflation",
-     "latest": 0.04,
+     "latest": 0.73,
      "description": "Tracks inflation pressure priced in markets, from energy, precious metals, industrial metals, and inflation-protected Treasury proxies."
     }
    ],
-   "regime": "Mega-Cap Leadership",
+   "regime": "Hard-Asset Bid / Dollar Weak",
    "default_window": "1M",
    "windows": [
     "1M",
     "3M"
    ],
    "history": [
-    {
-     "date": "2026-09-09",
-     "risk_appetite": -0.84,
-     "liquidity": -0.55,
-     "inflation": 0.28
-    },
     {
      "date": "2026-09-10",
      "risk_appetite": -1.22,
@@ -416,13 +410,19 @@
      "risk_appetite": 0.41,
      "liquidity": 0.01,
      "inflation": 0.04
+    },
+    {
+     "date": "2026-12-09",
+     "risk_appetite": 0.63,
+     "liquidity": 0.86,
+     "inflation": 0.73
     }
    ],
    "source": "YX Insights"
   },
   "fomc": {
-   "as_of": "2026-10-28",
-   "hash": "491f3a7f1571",
+   "as_of": "2026-12-09",
+   "hash": "11bab9e97088",
    "policy": {
     "target_range": {
      "lower": 3.75,
@@ -430,17 +430,17 @@
      "unit": "%"
     },
     "last_decision": {
-     "date": "2026-10-28",
+     "date": "2026-12-09",
      "action": "held"
     },
     "next_meeting": {
-     "start": "2026-12-08",
-     "date": "2026-12-09",
-     "projections": true
+     "start": "2027-01-26",
+     "date": "2027-01-27",
+     "projections": false
     }
    },
    "sep": {
-    "meeting": "2026-09-16",
+    "meeting": "2026-12-09",
     "columns": [
      "2026",
      "2027",
@@ -455,6 +455,71 @@
      "2029",
      "longer_run"
     ],
+    "medians": [
+     {
+      "key": "real_gdp",
+      "label": "Real GDP growth",
+      "unit": "%",
+      "values": {
+       "2026": 2.9,
+       "2027": 2.5,
+       "2028": 2.2,
+       "2029": 2.3,
+       "longer_run": 2.2
+      }
+     },
+     {
+      "key": "unemployment_rate",
+      "label": "Unemployment rate",
+      "unit": "%",
+      "values": {
+       "2026": 4.1,
+       "2027": 4.2,
+       "2028": 4.2,
+       "2029": 4.2,
+       "longer_run": 4.2
+      }
+     },
+     {
+      "key": "pce_inflation",
+      "label": "PCE inflation",
+      "unit": "%",
+      "values": {
+       "2026": 3.7,
+       "2027": 2.4,
+       "2028": 2.2,
+       "2029": 2.0,
+       "longer_run": 2.0
+      }
+     },
+     {
+      "key": "core_pce_inflation",
+      "label": "Core PCE inflation",
+      "unit": "%",
+      "values": {
+       "2026": 3.3,
+       "2027": 2.7,
+       "2028": 2.3,
+       "2029": 2.0,
+       "longer_run": null
+      }
+     },
+     {
+      "key": "fed_funds_rate",
+      "label": "Federal funds rate",
+      "unit": "%",
+      "values": {
+       "2026": 4.1,
+       "2027": 4.6,
+       "2028": 4.1,
+       "2029": 3.6,
+       "longer_run": 3.4
+      }
+     }
+    ]
+   },
+   "sep_previous": {
+    "meeting": "2026-09-16",
     "medians": [
      {
       "key": "real_gdp",
@@ -518,76 +583,11 @@
      }
     ]
    },
-   "sep_previous": {
-    "meeting": "2026-06-17",
-    "medians": [
-     {
-      "key": "real_gdp",
-      "label": "Real GDP growth",
-      "unit": "%",
-      "values": {
-       "2026": 2.2,
-       "2027": 2.3,
-       "2028": 2.2,
-       "2029": null,
-       "longer_run": 2.0
-      }
-     },
-     {
-      "key": "unemployment_rate",
-      "label": "Unemployment rate",
-      "unit": "%",
-      "values": {
-       "2026": 4.3,
-       "2027": 4.3,
-       "2028": 4.2,
-       "2029": null,
-       "longer_run": 4.2
-      }
-     },
-     {
-      "key": "pce_inflation",
-      "label": "PCE inflation",
-      "unit": "%",
-      "values": {
-       "2026": 3.6,
-       "2027": 2.3,
-       "2028": 2.0,
-       "2029": null,
-       "longer_run": 2.0
-      }
-     },
-     {
-      "key": "core_pce_inflation",
-      "label": "Core PCE inflation",
-      "unit": "%",
-      "values": {
-       "2026": 3.3,
-       "2027": 2.5,
-       "2028": 2.1,
-       "2029": null,
-       "longer_run": null
-      }
-     },
-     {
-      "key": "fed_funds_rate",
-      "label": "Federal funds rate",
-      "unit": "%",
-      "values": {
-       "2026": 3.8,
-       "2027": 3.6,
-       "2028": 3.4,
-       "2029": null,
-       "longer_run": 3.1
-      }
-     }
-    ]
-   },
    "source": "Federal Reserve, Summary of Economic Projections"
   },
   "treasury": {
-   "as_of": "2026-12-08",
-   "hash": "f69cff9dc9fb",
+   "as_of": "2026-12-09",
+   "hash": "e94bf56ed8e0",
    "tenors": [
     "3M",
     "2Y",
@@ -600,63 +600,63 @@
    "curves": [
     {
      "key": "today",
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "yields": {
-      "3M": 4.37,
-      "2Y": 4.83,
-      "5Y": 4.85,
-      "10Y": 5.01,
-      "30Y": 5.38
+      "3M": 4.38,
+      "2Y": 4.78,
+      "5Y": 4.78,
+      "10Y": 4.92,
+      "30Y": 5.31
      }
     },
     {
      "key": "one_month_ago",
-     "date": "2026-11-06",
+     "date": "2026-11-09",
      "yields": {
-      "3M": 4.19,
-      "2Y": 4.51,
-      "5Y": 4.64,
-      "10Y": 4.86,
+      "3M": 4.24,
+      "2Y": 4.56,
+      "5Y": 4.67,
+      "10Y": 4.88,
       "30Y": 5.26
      }
     },
     {
      "key": "one_year_ago",
-     "date": "2025-12-08",
+     "date": "2025-12-09",
      "yields": {
       "3M": 3.73,
-      "2Y": 3.57,
-      "5Y": 3.75,
-      "10Y": 4.17,
-      "30Y": 4.81
+      "2Y": 3.61,
+      "5Y": 3.78,
+      "10Y": 4.18,
+      "30Y": 4.8
      }
     }
    ],
    "spreads": [
     {
      "key": "today",
-     "date": "2026-12-08",
-     "10Y_minus_2Y": 0.18,
-     "30Y_minus_2Y": 0.55
+     "date": "2026-12-09",
+     "10Y_minus_2Y": 0.14,
+     "30Y_minus_2Y": 0.53
     },
     {
      "key": "one_month_ago",
-     "date": "2026-11-06",
-     "10Y_minus_2Y": 0.35,
-     "30Y_minus_2Y": 0.75
+     "date": "2026-11-09",
+     "10Y_minus_2Y": 0.32,
+     "30Y_minus_2Y": 0.7
     },
     {
      "key": "one_year_ago",
-     "date": "2025-12-08",
-     "10Y_minus_2Y": 0.6,
-     "30Y_minus_2Y": 1.24
+     "date": "2025-12-09",
+     "10Y_minus_2Y": 0.57,
+     "30Y_minus_2Y": 1.19
     }
    ],
    "source": "US Treasury"
   },
   "indicators": {
-   "as_of": "2026-12-08",
-   "hash": "f7c3591d7778",
+   "as_of": "2026-12-10",
+   "hash": "ee49320e7eef",
    "groups": [
     {
      "key": "employment",
@@ -785,17 +785,16 @@
       {
        "key": "jobless_claims",
        "label": "Initial jobless claims",
-       "value": 181,
+       "value": 193,
        "unit": "thousand",
-       "prior": 191,
-       "change": -10,
-       "ref_period": "Week ending 28 November 2026",
-       "ref_date": "2026-11-28",
-       "released": "2026-12-03",
-       "next_release": "2026-12-10",
+       "prior": 181,
+       "change": 12,
+       "ref_period": "Week ending 5 December 2026",
+       "ref_date": "2026-12-05",
+       "released": "2026-12-10",
+       "next_release": "2026-12-17",
        "z": null,
        "spark": [
-        216,
         217,
         217,
         209,
@@ -818,7 +817,8 @@
         202,
         202,
         191,
-        181
+        181,
+        193
        ],
        "source": "US Department of Labor"
       },
@@ -1081,9 +1081,9 @@
        "unit": "%",
        "prior": 3.89,
        "change": 0.0,
-       "ref_period": "7 December 2026",
-       "ref_date": "2026-12-07",
-       "released": "2026-12-08",
+       "ref_period": "8 December 2026",
+       "ref_date": "2026-12-08",
+       "released": "2026-12-09",
        "next_release": null,
        "z": null,
        "spark": [
@@ -1104,7 +1104,7 @@
         3.88,
         3.88,
         3.88,
-        3.88,
+        3.89,
         3.89,
         3.89,
         3.89,
@@ -1117,17 +1117,16 @@
       {
        "key": "treasury_10y",
        "label": "10-year Treasury yield",
-       "value": 5.01,
+       "value": 4.92,
        "unit": "%",
        "prior": 5.01,
-       "change": 0.0,
-       "ref_period": "8 December 2026",
-       "ref_date": "2026-12-08",
-       "released": "2026-12-08",
+       "change": -0.09,
+       "ref_period": "9 December 2026",
+       "ref_date": "2026-12-09",
+       "released": "2026-12-09",
        "next_release": null,
        "z": null,
        "spark": [
-        4.95,
         4.9,
         4.84,
         4.86,
@@ -1150,24 +1149,24 @@
         5.08,
         5.01,
         5.01,
-        5.01
+        5.01,
+        4.92
        ],
        "source": "US Treasury"
       },
       {
        "key": "real_10y",
        "label": "10-year real yield (TIPS)",
-       "value": 2.88,
+       "value": 2.81,
        "unit": "%",
-       "prior": 2.89,
-       "change": -0.01,
-       "ref_period": "8 December 2026",
-       "ref_date": "2026-12-08",
-       "released": "2026-12-08",
+       "prior": 2.88,
+       "change": -0.07,
+       "ref_period": "9 December 2026",
+       "ref_date": "2026-12-09",
+       "released": "2026-12-09",
        "next_release": null,
        "z": null,
        "spark": [
-        2.65,
         2.64,
         2.6,
         2.63,
@@ -1190,24 +1189,24 @@
         2.95,
         2.9,
         2.89,
-        2.88
+        2.88,
+        2.81
        ],
        "source": "US Treasury"
       },
       {
        "key": "breakeven_10y",
        "label": "10-year breakeven inflation",
-       "value": 2.13,
+       "value": 2.11,
        "unit": "%",
-       "prior": 2.12,
-       "change": 0.01,
-       "ref_period": "8 December 2026",
-       "ref_date": "2026-12-08",
-       "released": "2026-12-08",
+       "prior": 2.13,
+       "change": -0.02,
+       "ref_period": "9 December 2026",
+       "ref_date": "2026-12-09",
+       "released": "2026-12-09",
        "next_release": null,
        "z": null,
        "spark": [
-        2.3,
         2.26,
         2.24,
         2.23,
@@ -1230,7 +1229,8 @@
         2.13,
         2.11,
         2.12,
-        2.13
+        2.13,
+        2.11
        ],
        "source": "US Treasury",
        "note": "10-year Treasury yield minus the 10-year TIPS yield"
