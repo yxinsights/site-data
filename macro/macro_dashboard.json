@@ -1,44 +1,38 @@
 {
  "schema": "yx_macro_dashboard/1",
- "generated_at": "2026-12-14T13:50:00+00:00",
+ "generated_at": "2026-12-15T13:50:00+00:00",
  "sections": {
   "factors": {
-   "as_of": "2026-12-11",
-   "hash": "c53d31c36c73",
+   "as_of": "2026-12-14",
+   "hash": "670fcaabc663",
    "method": "Each day's market move is scored as a rolling one-year z-score, then combined into three factors.",
    "factors": [
     {
      "key": "risk_appetite",
      "label": "Risk appetite",
-     "latest": 0.39,
+     "latest": -0.82,
      "description": "Tracks how much risk markets are taking, from equity, high-yield credit, and crypto proxies, with equity volatility counting against it."
     },
     {
      "key": "liquidity",
      "label": "Liquidity",
-     "latest": 0.37,
+     "latest": 0.14,
      "description": "Tracks how easy financial conditions are, from Treasury and inflation-protected bond proxies and high-yield credit, with a stronger dollar and yen counting against it."
     },
     {
      "key": "inflation",
      "label": "Inflation",
-     "latest": -0.41,
+     "latest": -0.47,
      "description": "Tracks inflation pressure priced in markets, from energy, precious metals, industrial metals, and inflation-protected Treasury proxies."
     }
    ],
-   "regime": "Goldilocks / Soft Landing",
+   "regime": "Risk-Off (Mixed)",
    "default_window": "1M",
    "windows": [
     "1M",
     "3M"
    ],
    "history": [
-    {
-     "date": "2026-09-14",
-     "risk_appetite": -0.39,
-     "liquidity": -0.28,
-     "inflation": -0.45
-    },
     {
      "date": "2026-09-15",
      "risk_appetite": -0.73,
@@ -416,6 +410,12 @@
      "risk_appetite": 0.39,
      "liquidity": 0.37,
      "inflation": -0.41
+    },
+    {
+     "date": "2026-12-14",
+     "risk_appetite": -0.82,
+     "liquidity": 0.14,
+     "inflation": -0.47
     }
    ],
    "source": "YX Insights"
@@ -586,8 +586,8 @@
    "source": "Federal Reserve, Summary of Economic Projections"
   },
   "treasury": {
-   "as_of": "2026-12-11",
-   "hash": "b1a4a2c5776a",
+   "as_of": "2026-12-14",
+   "hash": "e100c085bcc2",
    "tenors": [
     "3M",
     "2Y",
@@ -600,63 +600,63 @@
    "curves": [
     {
      "key": "today",
-     "date": "2026-12-11",
+     "date": "2026-12-14",
      "yields": {
-      "3M": 4.37,
-      "2Y": 4.74,
-      "5Y": 4.73,
-      "10Y": 4.88,
-      "30Y": 5.26
+      "3M": 4.39,
+      "2Y": 4.72,
+      "5Y": 4.7,
+      "10Y": 4.86,
+      "30Y": 5.24
      }
     },
     {
      "key": "one_month_ago",
-     "date": "2026-11-10",
+     "date": "2026-11-13",
      "yields": {
-      "3M": 4.3,
-      "2Y": 4.73,
-      "5Y": 4.81,
-      "10Y": 4.98,
-      "30Y": 5.35
+      "3M": 4.32,
+      "2Y": 4.88,
+      "5Y": 4.98,
+      "10Y": 5.15,
+      "30Y": 5.47
      }
     },
     {
      "key": "one_year_ago",
-     "date": "2025-12-11",
+     "date": "2025-12-12",
      "yields": {
-      "3M": 3.66,
+      "3M": 3.63,
       "2Y": 3.52,
-      "5Y": 3.72,
-      "10Y": 4.14,
-      "30Y": 4.79
+      "5Y": 3.75,
+      "10Y": 4.19,
+      "30Y": 4.85
      }
     }
    ],
    "spreads": [
     {
      "key": "today",
-     "date": "2026-12-11",
+     "date": "2026-12-14",
      "10Y_minus_2Y": 0.14,
      "30Y_minus_2Y": 0.52
     },
     {
      "key": "one_month_ago",
-     "date": "2026-11-10",
-     "10Y_minus_2Y": 0.25,
-     "30Y_minus_2Y": 0.62
+     "date": "2026-11-13",
+     "10Y_minus_2Y": 0.27,
+     "30Y_minus_2Y": 0.59
     },
     {
      "key": "one_year_ago",
-     "date": "2025-12-11",
-     "10Y_minus_2Y": 0.62,
-     "30Y_minus_2Y": 1.27
+     "date": "2025-12-12",
+     "10Y_minus_2Y": 0.67,
+     "30Y_minus_2Y": 1.33
     }
    ],
    "source": "US Treasury"
   },
   "indicators": {
-   "as_of": "2026-12-11",
-   "hash": "16e2fc16937b",
+   "as_of": "2026-12-14",
+   "hash": "d3031073837a",
    "groups": [
     {
      "key": "employment",
@@ -1079,11 +1079,11 @@
        "label": "Effective federal funds rate",
        "value": 4.14,
        "unit": "%",
-       "prior": 3.89,
-       "change": 0.25,
-       "ref_period": "10 December 2026",
-       "ref_date": "2026-12-10",
-       "released": "2026-12-11",
+       "prior": 4.14,
+       "change": 0.0,
+       "ref_period": "11 December 2026",
+       "ref_date": "2026-12-11",
+       "released": "2026-12-14",
        "next_release": null,
        "z": null,
        "spark": [
@@ -1101,7 +1101,6 @@
         3.88,
         3.88,
         3.88,
-        3.88,
         3.89,
         3.89,
         3.89,
@@ -1110,6 +1109,7 @@
         3.89,
         3.89,
         3.89,
+        4.14,
         4.14
        ],
        "source": "Federal Reserve Bank of New York"
@@ -1117,17 +1117,16 @@
       {
        "key": "treasury_10y",
        "label": "10-year Treasury yield",
-       "value": 4.88,
+       "value": 4.86,
        "unit": "%",
-       "prior": 4.93,
-       "change": -0.05,
-       "ref_period": "11 December 2026",
-       "ref_date": "2026-12-11",
-       "released": "2026-12-11",
+       "prior": 4.88,
+       "change": -0.02,
+       "ref_period": "14 December 2026",
+       "ref_date": "2026-12-14",
+       "released": "2026-12-14",
        "next_release": null,
        "z": null,
        "spark": [
-        4.86,
         4.88,
         4.98,
         5.1,
@@ -1150,24 +1149,24 @@
         5.01,
         4.92,
         4.93,
-        4.88
+        4.88,
+        4.86
        ],
        "source": "US Treasury"
       },
       {
        "key": "real_10y",
        "label": "10-year real yield (TIPS)",
-       "value": 2.79,
+       "value": 2.78,
        "unit": "%",
-       "prior": 2.8,
+       "prior": 2.79,
        "change": -0.01,
-       "ref_period": "11 December 2026",
-       "ref_date": "2026-12-11",
-       "released": "2026-12-11",
+       "ref_period": "14 December 2026",
+       "ref_date": "2026-12-14",
+       "released": "2026-12-14",
        "next_release": null,
        "z": null,
        "spark": [
-        2.63,
         2.66,
         2.78,
         2.86,
@@ -1190,24 +1189,24 @@
         2.88,
         2.81,
         2.8,
-        2.79
+        2.79,
+        2.78
        ],
        "source": "US Treasury"
       },
       {
        "key": "breakeven_10y",
        "label": "10-year breakeven inflation",
-       "value": 2.09,
+       "value": 2.08,
        "unit": "%",
-       "prior": 2.13,
-       "change": -0.04,
-       "ref_period": "11 December 2026",
-       "ref_date": "2026-12-11",
-       "released": "2026-12-11",
+       "prior": 2.09,
+       "change": -0.01,
+       "ref_period": "14 December 2026",
+       "ref_date": "2026-12-14",
+       "released": "2026-12-14",
        "next_release": null,
        "z": null,
        "spark": [
-        2.23,
         2.22,
         2.2,
         2.24,
@@ -1230,7 +1229,8 @@
         2.13,
         2.11,
         2.13,
-        2.09
+        2.09,
+        2.08
        ],
        "source": "US Treasury",
        "note": "10-year Treasury yield minus the 10-year TIPS yield"
