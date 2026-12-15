@@ -1,47 +1,47 @@
 {
  "schema": "yx_regression/1",
- "generated_at": "2026-12-14T06:30:02Z",
- "prices_to": "2026-12-14",
+ "generated_at": "2026-12-15T06:30:01Z",
+ "prices_to": "2026-12-15",
  "assets": [
   {
    "ticker": "SPY",
    "name": "S&P 500",
    "keep": "exponential",
    "r2": 0.861,
-   "last_date": "2026-12-11",
-   "last_price": 705.29
+   "last_date": "2026-12-14",
+   "last_price": 697.43
   },
   {
    "ticker": "QQQ",
    "name": "Nasdaq 100",
    "keep": "exponential",
    "r2": 0.823,
-   "last_date": "2026-12-11",
-   "last_price": 640.57
+   "last_date": "2026-12-14",
+   "last_price": 631.8
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
    "keep": "exponential",
-   "r2": 0.628,
-   "last_date": "2026-12-11",
-   "last_price": 349.17
+   "r2": 0.627,
+   "last_date": "2026-12-14",
+   "last_price": 362.57
   },
   {
    "ticker": "BTCUSD",
    "name": "Bitcoin",
    "keep": "power_law",
    "r2": 0.549,
-   "last_date": "2026-12-14",
-   "last_price": 47175.79
+   "last_date": "2026-12-15",
+   "last_price": 45686.07
   },
   {
    "ticker": "ETHUSD",
    "name": "Ethereum",
    "keep": "power_law",
-   "r2": 0.521,
-   "last_date": "2026-12-14",
-   "last_price": 1459.25
+   "r2": 0.52,
+   "last_date": "2026-12-15",
+   "last_price": 1386.89
   }
  ]
 }
