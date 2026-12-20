@@ -1,13 +1,13 @@
 {
  "schema": "yx_regression/1",
- "generated_at": "2026-12-19T06:30:01Z",
- "prices_to": "2026-12-18",
+ "generated_at": "2026-12-20T06:30:02Z",
+ "prices_to": "2026-12-20",
  "assets": [
   {
    "ticker": "SPY",
    "name": "S&P 500",
    "keep": "exponential",
-   "r2": 0.861,
+   "r2": 0.862,
    "last_date": "2026-12-18",
    "last_price": 727.39
   },
@@ -32,16 +32,16 @@
    "name": "Bitcoin",
    "keep": "power_law",
    "r2": 0.549,
-   "last_date": "2026-12-18",
-   "last_price": 45719.52
+   "last_date": "2026-12-20",
+   "last_price": 46834.43
   },
   {
    "ticker": "ETHUSD",
    "name": "Ethereum",
    "keep": "power_law",
-   "r2": 0.518,
-   "last_date": "2026-12-18",
-   "last_price": 1515.44
+   "r2": 0.517,
+   "last_date": "2026-12-20",
+   "last_price": 1559.22
   }
  ]
 }
