@@ -112,6 +112,10 @@
    "band": "depends",
    "as_of": "2026-12-22"
   },
+  "HON": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
   "HUBS": {
    "band": "less",
    "as_of": "2026-12-22"
@@ -126,6 +130,10 @@
   },
   "INTU": {
    "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "ISRG": {
+   "band": "more",
    "as_of": "2026-12-22"
   },
   "JNJ": {
@@ -148,6 +156,10 @@
    "band": "depends",
    "as_of": "2026-12-22"
   },
+  "LOW": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
   "LRCX": {
    "band": "depends",
    "as_of": "2026-12-22"
@@ -162,6 +174,10 @@
   },
   "META": {
    "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "MRK": {
+   "band": "depends",
    "as_of": "2026-12-22"
   },
   "MSFT": {
@@ -200,11 +216,23 @@
    "band": "more",
    "as_of": "2026-12-22"
   },
+  "PEP": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "PFE": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
   "PG": {
    "band": "more",
    "as_of": "2026-12-22"
   },
   "PLTR": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "SBUX": {
    "band": "more",
    "as_of": "2026-12-22"
   },
