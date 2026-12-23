@@ -1,0 +1,140 @@
+{
+ "bands": {
+  "AAPL": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "AMAT": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "AMD": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "AMZN": {
+   "band": "same",
+   "as_of": "2026-12-22"
+  },
+  "ANET": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "AVGO": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "CRM": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "CRWD": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "CSCO": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "DUOL": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "GOOGL": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "HD": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "HUBS": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "INTC": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "LMT": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "LRCX": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "MA": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "META": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "MSFT": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "MSI": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "MU": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "NFLX": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "NOW": {
+   "band": "same",
+   "as_of": "2026-12-22"
+  },
+  "NVDA": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "OKTA": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "PANW": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "PLTR": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "SNDK": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "SNPS": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "TSLA": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "TTD": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "TXN": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "UBER": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "V": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  }
+ }
+}
