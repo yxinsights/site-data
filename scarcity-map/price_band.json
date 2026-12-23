@@ -20,8 +20,24 @@
    "band": "more",
    "as_of": "2026-12-22"
   },
+  "ASML": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
   "AVGO": {
    "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "BKNG": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "CDNS": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "COST": {
+   "band": "more",
    "as_of": "2026-12-22"
   },
   "CRM": {
@@ -36,7 +52,19 @@
    "band": "more",
    "as_of": "2026-12-22"
   },
+  "DDOG": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "DELL": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
   "DUOL": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "GEV": {
    "band": "more",
    "as_of": "2026-12-22"
   },
@@ -52,7 +80,23 @@
    "band": "less",
    "as_of": "2026-12-22"
   },
+  "IBM": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
   "INTC": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "INTU": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "KLAC": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "LLY": {
    "band": "more",
    "as_of": "2026-12-22"
   },
@@ -108,16 +152,32 @@
    "band": "more",
    "as_of": "2026-12-22"
   },
+  "SHOP": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
   "SNDK": {
    "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "SNOW": {
+   "band": "more",
    "as_of": "2026-12-22"
   },
   "SNPS": {
    "band": "more",
    "as_of": "2026-12-22"
   },
+  "STX": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
   "TSLA": {
    "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "TSM": {
+   "band": "less",
    "as_of": "2026-12-22"
   },
   "TTD": {
@@ -133,6 +193,18 @@
    "as_of": "2026-12-22"
   },
   "V": {
+   "band": "depends",
+   "as_of": "2026-12-22"
+  },
+  "WDC": {
+   "band": "less",
+   "as_of": "2026-12-22"
+  },
+  "WMT": {
+   "band": "more",
+   "as_of": "2026-12-22"
+  },
+  "XOM": {
    "band": "depends",
    "as_of": "2026-12-22"
   }
