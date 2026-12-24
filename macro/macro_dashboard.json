@@ -1,44 +1,38 @@
 {
  "schema": "yx_macro_dashboard/1",
- "generated_at": "2026-12-23T13:50:00+00:00",
+ "generated_at": "2026-12-24T13:50:00+00:00",
  "sections": {
   "factors": {
-   "as_of": "2026-12-22",
-   "hash": "ef2f4876601a",
+   "as_of": "2026-12-23",
+   "hash": "c51a8d511427",
    "method": "Each day's market move is scored as a rolling one-year z-score, then combined into three factors.",
    "factors": [
     {
      "key": "risk_appetite",
      "label": "Risk appetite",
-     "latest": -0.31,
+     "latest": 0.66,
      "description": "Tracks how much risk markets are taking, from equity, high-yield credit, and crypto proxies, with equity volatility counting against it."
     },
     {
      "key": "liquidity",
      "label": "Liquidity",
-     "latest": 0.14,
+     "latest": -0.06,
      "description": "Tracks how easy financial conditions are, from Treasury and inflation-protected bond proxies and high-yield credit, with a stronger dollar and yen counting against it."
     },
     {
      "key": "inflation",
      "label": "Inflation",
-     "latest": 0.18,
+     "latest": -0.07,
      "description": "Tracks inflation pressure priced in markets, from energy, precious metals, industrial metals, and inflation-protected Treasury proxies."
     }
    ],
-   "regime": "Risk-Off (Mixed)",
+   "regime": "Credit-Led Risk-On",
    "default_window": "1M",
    "windows": [
     "1M",
     "3M"
    ],
    "history": [
-    {
-     "date": "2026-09-23",
-     "risk_appetite": -1.43,
-     "liquidity": -2.26,
-     "inflation": -0.72
-    },
     {
      "date": "2026-09-24",
      "risk_appetite": -0.4,
@@ -416,6 +410,12 @@
      "risk_appetite": -0.31,
      "liquidity": 0.14,
      "inflation": 0.18
+    },
+    {
+     "date": "2026-12-23",
+     "risk_appetite": 0.66,
+     "liquidity": -0.06,
+     "inflation": -0.07
     }
    ],
    "source": "YX Insights"
@@ -586,8 +586,8 @@
    "source": "Federal Reserve, Summary of Economic Projections"
   },
   "treasury": {
-   "as_of": "2026-12-22",
-   "hash": "00c495706742",
+   "as_of": "2026-12-23",
+   "hash": "034cfd227cdb",
    "tenors": [
     "3M",
     "2Y",
@@ -600,63 +600,63 @@
    "curves": [
     {
      "key": "today",
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "yields": {
-      "3M": 4.45,
-      "2Y": 4.85,
-      "5Y": 4.86,
-      "10Y": 5.02,
-      "30Y": 5.41
+      "3M": 4.46,
+      "2Y": 4.86,
+      "5Y": 4.87,
+      "10Y": 5.03,
+      "30Y": 5.42
      }
     },
     {
      "key": "one_month_ago",
-     "date": "2026-11-20",
+     "date": "2026-11-23",
      "yields": {
-      "3M": 4.32,
+      "3M": 4.37,
       "2Y": 4.63,
-      "5Y": 4.71,
+      "5Y": 4.74,
       "10Y": 4.92,
-      "30Y": 5.31
+      "30Y": 5.29
      }
     },
     {
      "key": "one_year_ago",
-     "date": "2025-12-22",
+     "date": "2025-12-23",
      "yields": {
-      "3M": 3.64,
-      "2Y": 3.44,
-      "5Y": 3.71,
-      "10Y": 4.17,
-      "30Y": 4.84
+      "3M": 3.65,
+      "2Y": 3.48,
+      "5Y": 3.72,
+      "10Y": 4.18,
+      "30Y": 4.83
      }
     }
    ],
    "spreads": [
     {
      "key": "today",
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "10Y_minus_2Y": 0.17,
      "30Y_minus_2Y": 0.56
     },
     {
      "key": "one_month_ago",
-     "date": "2026-11-20",
+     "date": "2026-11-23",
      "10Y_minus_2Y": 0.29,
-     "30Y_minus_2Y": 0.68
+     "30Y_minus_2Y": 0.66
     },
     {
      "key": "one_year_ago",
-     "date": "2025-12-22",
-     "10Y_minus_2Y": 0.73,
-     "30Y_minus_2Y": 1.4
+     "date": "2025-12-23",
+     "10Y_minus_2Y": 0.7,
+     "30Y_minus_2Y": 1.35
     }
    ],
    "source": "US Treasury"
   },
   "indicators": {
-   "as_of": "2026-12-23",
-   "hash": "58b7a2d7f949",
+   "as_of": "2026-12-24",
+   "hash": "b0d4a7248a23",
    "groups": [
     {
      "key": "employment",
@@ -787,15 +787,14 @@
        "label": "Initial jobless claims",
        "value": 181,
        "unit": "thousand",
-       "prior": 195,
-       "change": -14,
-       "ref_period": "Week ending 12 December 2026",
-       "ref_date": "2026-12-12",
-       "released": "2026-12-17",
-       "next_release": "2026-12-24",
+       "prior": 181,
+       "change": 0,
+       "ref_period": "Week ending 19 December 2026",
+       "ref_date": "2026-12-19",
+       "released": "2026-12-24",
+       "next_release": "2026-12-31",
        "z": null,
        "spark": [
-        217,
         209,
         189,
         198,
@@ -818,6 +817,7 @@
         191,
         181,
         195,
+        181,
         181
        ],
        "source": "US Department of Labor"
@@ -1081,9 +1081,9 @@
        "unit": "%",
        "prior": 4.14,
        "change": 0.0,
-       "ref_period": "21 December 2026",
-       "ref_date": "2026-12-21",
-       "released": "2026-12-22",
+       "ref_period": "22 December 2026",
+       "ref_date": "2026-12-22",
+       "released": "2026-12-23",
        "next_release": null,
        "z": null,
        "spark": [
@@ -1094,7 +1094,6 @@
         3.88,
         3.88,
         3.88,
-        3.88,
         3.89,
         3.89,
         3.89,
@@ -1103,6 +1102,7 @@
         3.89,
         3.89,
         3.89,
+        4.14,
         4.14,
         4.14,
         4.14,
@@ -1117,17 +1117,16 @@
       {
        "key": "treasury_10y",
        "label": "10-year Treasury yield",
-       "value": 5.02,
+       "value": 5.03,
        "unit": "%",
        "prior": 5.02,
-       "change": 0.0,
-       "ref_period": "22 December 2026",
-       "ref_date": "2026-12-22",
-       "released": "2026-12-22",
+       "change": 0.01,
+       "ref_period": "23 December 2026",
+       "ref_date": "2026-12-23",
+       "released": "2026-12-23",
        "next_release": null,
        "z": null,
        "spark": [
-        5.07,
         5.04,
         4.92,
         4.92,
@@ -1150,7 +1149,8 @@
         4.99,
         4.98,
         5.02,
-        5.02
+        5.02,
+        5.03
        ],
        "source": "US Treasury"
       },
@@ -1159,15 +1159,14 @@
        "label": "10-year real yield (TIPS)",
        "value": 2.86,
        "unit": "%",
-       "prior": 2.87,
-       "change": -0.01,
-       "ref_period": "22 December 2026",
-       "ref_date": "2026-12-22",
-       "released": "2026-12-22",
+       "prior": 2.86,
+       "change": 0.0,
+       "ref_period": "23 December 2026",
+       "ref_date": "2026-12-23",
+       "released": "2026-12-23",
        "next_release": null,
        "z": null,
        "spark": [
-        2.88,
         2.88,
         2.77,
         2.79,
@@ -1190,6 +1189,7 @@
         2.86,
         2.84,
         2.87,
+        2.86,
         2.86
        ],
        "source": "US Treasury"
@@ -1197,17 +1197,16 @@
       {
        "key": "breakeven_10y",
        "label": "10-year breakeven inflation",
-       "value": 2.16,
+       "value": 2.17,
        "unit": "%",
-       "prior": 2.15,
+       "prior": 2.16,
        "change": 0.01,
-       "ref_period": "22 December 2026",
-       "ref_date": "2026-12-22",
-       "released": "2026-12-22",
+       "ref_period": "23 December 2026",
+       "ref_date": "2026-12-23",
+       "released": "2026-12-23",
        "next_release": null,
        "z": null,
        "spark": [
-        2.19,
         2.16,
         2.15,
         2.13,
@@ -1230,7 +1229,8 @@
         2.13,
         2.14,
         2.15,
-        2.16
+        2.16,
+        2.17
        ],
        "source": "US Treasury",
        "note": "10-year Treasury yield minus the 10-year TIPS yield"
@@ -1370,14 +1370,14 @@
       {
        "key": "building_permits",
        "label": "Building permits, annual rate",
-       "value": 1191,
+       "value": 1214,
        "unit": "thousand",
        "prior": 1297,
-       "change": -106,
+       "change": -83,
        "ref_period": "November 2026",
        "ref_date": "2026-11-01",
-       "released": "2026-12-17",
-       "next_release": "2026-12-23",
+       "released": "2026-12-23",
+       "next_release": null,
        "z": null,
        "spark": [
         1467,
@@ -1403,7 +1403,7 @@
         1403,
         1398,
         1297,
-        1191
+        1214
        ],
        "source": "Census Bureau"
       },
