@@ -1,7 +1,7 @@
 {
  "schema": "yx_regression/1",
- "generated_at": "2026-12-27T06:30:01Z",
- "prices_to": "2026-12-27",
+ "generated_at": "2026-12-28T06:30:01Z",
+ "prices_to": "2026-12-28",
  "assets": [
   {
    "ticker": "SPY",
@@ -32,16 +32,16 @@
    "name": "Bitcoin",
    "keep": "power_law",
    "r2": 0.549,
-   "last_date": "2026-12-27",
-   "last_price": 49175.09
+   "last_date": "2026-12-28",
+   "last_price": 48269.46
   },
   {
    "ticker": "ETHUSD",
    "name": "Ethereum",
    "keep": "power_law",
    "r2": 0.512,
-   "last_date": "2026-12-27",
-   "last_price": 1576.43
+   "last_date": "2026-12-28",
+   "last_price": 1555.19
   }
  ]
 }
