@@ -1,44 +1,38 @@
 {
  "schema": "yx_macro_dashboard/1",
- "generated_at": "2026-12-25T13:50:00+00:00",
+ "generated_at": "2026-12-28T13:50:00+00:00",
  "sections": {
   "factors": {
-   "as_of": "2026-12-24",
-   "hash": "9acdfab99ece",
+   "as_of": "2026-12-25",
+   "hash": "a47296a7f487",
    "method": "Each day's market move is scored as a rolling one-year z-score, then combined into three factors.",
    "factors": [
     {
      "key": "risk_appetite",
      "label": "Risk appetite",
-     "latest": 0.85,
+     "latest": -0.03,
      "description": "Tracks how much risk markets are taking, from equity, high-yield credit, and crypto proxies, with equity volatility counting against it."
     },
     {
      "key": "liquidity",
      "label": "Liquidity",
-     "latest": 0.31,
+     "latest": 0.04,
      "description": "Tracks how easy financial conditions are, from Treasury and inflation-protected bond proxies and high-yield credit, with a stronger dollar and yen counting against it."
     },
     {
      "key": "inflation",
      "label": "Inflation",
-     "latest": -0.01,
+     "latest": 0.0,
      "description": "Tracks inflation pressure priced in markets, from energy, precious metals, industrial metals, and inflation-protected Treasury proxies."
     }
    ],
-   "regime": "Reflation",
+   "regime": "Neutral / Transition",
    "default_window": "1M",
    "windows": [
     "1M",
     "3M"
    ],
    "history": [
-    {
-     "date": "2026-09-25",
-     "risk_appetite": 0.29,
-     "liquidity": 0.3,
-     "inflation": 0.05
-    },
     {
      "date": "2026-09-28",
      "risk_appetite": -0.98,
@@ -416,6 +410,12 @@
      "risk_appetite": 0.85,
      "liquidity": 0.31,
      "inflation": -0.01
+    },
+    {
+     "date": "2026-12-25",
+     "risk_appetite": -0.03,
+     "liquidity": 0.04,
+     "inflation": 0.0
     }
    ],
    "source": "YX Insights"
